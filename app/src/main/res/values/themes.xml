@@ -1,0 +1,10 @@
+<resources>
+    <!--
+      Minimal host theme: the entire UI is Jetpack Compose, so all this does
+      is paint the window before the first frame and provide a NoActionBar
+      base for edge-to-edge.
+    -->
+    <style name="Theme.SixChan" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Demo artwork for the offline dataset: a stylized riced desktop. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="600dp"
+    android:height="400dp"
+    android:viewportWidth="600"
+    android:viewportHeight="400">
+
+    <!-- backdrop -->
+    <path
+        android:fillColor="#1B1F2E"
+        android:pathData="M0,0h600v400h-600z" />
+
+    <!-- monitor frame -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M140,70h320a16,16 0 0 1 16,16v170a16,16 0 0 1 -16,16h-320a16,16 0 0 1 -16,-16v-170a16,16 0 0 1 16,-16z" />
+
+    <!-- screen -->
+    <path
+        android:fillColor="#0F1420"
+        android:pathData="M160,90h280v150h-280z" />
+
+    <!-- terminal window -->
+    <path
+        android:fillColor="#26E0C8"
+        android:pathData="M176,106h120v10h-120z" />
+    <path
+        android:fillColor="#5A6B8C"
+        android:pathData="M176,130h248v10h-248z" />
+    <path
+        android:fillColor="#5A6B8C"
+        android:pathData="M176,154h200v10h-200z" />
+    <path
+        android:fillColor="#3C4A66"
+        android:pathData="M176,178h160v10h-160z" />
+
+    <!-- status LED -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M424,240m-6,0a6,6 0 1 0 12,0a6,6 0 1 0 -12,0z" />
+
+    <!-- stand + base -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M280,272h40v20h-40z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M240,292h120a10,10 0 0 1 10,10v6h-140v-6a10,10 0 0 1 10,-10z" />
+</vector>

@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">6chan</string>
+
+    <!-- Generic -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_test">Save and test</string>
+    <string name="action_attach">Attach image</string>
+    <string name="action_replace">Replace image</string>
+    <string name="action_post">Post</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_thumbnail">Thread thumbnail</string>
+    <string name="cd_image">Attached image</string>
+    <string name="cd_sticky">Sticky</string>
+    <string name="cd_locked">Locked</string>
+    <string name="cd_favorite">Add to favorites</string>
+    <string name="cd_unfavorite">Remove from favorites</string>
+    <string name="cd_remove_attachment">Remove attachment</string>
+    <string name="cd_scroll_top">Scroll to top</string>
+    <string name="cd_scroll_bottom">Jump to latest posts</string>
+    <string name="cd_share">Share thread</string>
+    <string name="cd_new_thread">Start a new thread</string>
+    <string name="cd_clear_cache">Clear cached data</string>
+
+    <!-- Boards -->
+    <string name="filter_boards_hint">Filter boards</string>
+    <string name="empty_boards">No boards found</string>
+    <string name="nsfw_badge">NSFW</string>
+    <string name="robot9k_badge">r9k</string>
+
+    <!-- Threads -->
+    <string name="no_subject">(no subject)</string>
+    <string name="empty_threads">No threads yet</string>
+    <string name="new_thread">New thread</string>
+    <string name="load_more">Load more</string>
+
+    <!-- Thread detail -->
+    <string name="thread_title">Thread #%1$d</string>
+    <string name="empty_posts">No posts</string>
+    <string name="reply">Reply</string>
+    <string name="anonymous">Anonymous</string>
+    <string name="posted">Posted!</string>
+    <string name="nsfw_reveal">NSFW - tap to reveal</string>
+    <string name="bgm_title">Thread BGM</string>
+    <string name="bgm_badge">BGM</string>
+
+    <!-- Composer -->
+    <string name="composer_new_thread">Start a new thread</string>
+    <string name="composer_reply">Reply to thread</string>
+    <string name="label_subject">Subject</string>
+    <string name="label_name">Name (optional)</string>
+    <string name="label_comment">Comment</string>
+    <string name="label_nsfw">Mark as NSFW</string>
+    <string name="label_poll_question">Poll question (optional)</string>
+    <string name="label_poll_options">Poll options</string>
+    <string name="label_poll_options_help">Comma-separated, 2-10 options. Leave empty for no poll.</string>
+    <string name="label_captcha">Captcha</string>
+    <string name="label_captcha_answer">Answer</string>
+    <string name="cd_captcha">Captcha challenge image</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_connection">Connection</string>
+    <string name="settings_base_url">API base URL</string>
+    <string name="settings_base_url_help">Any 6chan server. Default: %1$s</string>
+    <string name="settings_demo">Demo data</string>
+    <string name="settings_demo_help">Browse a built-in dataset (five threads, including one with a poll) without a server. Replies, new threads and votes are kept for this session.</string>
+    <string name="settings_demo_toggle">Use demo data</string>
+    <string name="settings_content">Content &amp; media</string>
+    <string name="settings_content_help">How threads and attachments are displayed.</string>
+    <string name="settings_blur_nsfw">Blur NSFW media</string>
+    <string name="settings_data_saver">Data saver</string>
+    <string name="settings_data_saver_help">Load thumbnails instead of full images inside threads. Tap an image to view it in full size.</string>
+    <string name="settings_show_flags">Show country flags</string>
+    <string name="settings_widget">Home screen widget</string>
+    <string name="settings_widget_help">The Latest threads widget shows this board.</string>
+    <string name="settings_widget_none">None</string>
+    <string name="settings_widget_no_boards">Save a working API base URL first to pick a widget board.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_text">6chan for Android. An open client that talks to the 6chan API - boards, threads, replies and images.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_license">Open source license (AGPL v3)</string>
+    <string name="settings_open_about">About 6chan for Android</string>
+
+    <!-- Storage -->
+    <string name="settings_storage">Storage</string>
+    <string name="settings_cache_help">Cached images, thumbnails and other temporary data.</string>
+    <string name="settings_cache_size">Using %1$s</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_cache_cleared">Cleared %1$s of cached data</string>
+
+    <!-- Demo mode -->
+    <string name="demo_banner">Demo data - five built-in threads, no server connected</string>
+    <string name="use_demo_data">Use demo data</string>
+
+    <!-- Polls -->
+    <string name="cd_poll">Thread poll</string>
+
+    <!-- License -->
+    <string name="license_title">License</string>
+    <string name="license_intro">6chan for Android is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, version 3 of the License. The complete license text follows.</string>
+
+    <!-- About screen -->
+    <string name="about_title">About</string>
+    <string name="about_app_name">6chan for Android</string>
+    <string name="about_tagline">An open, native Android client for 6chan. A pure API consumer: every board, thread, post and image comes straight from the 6chan server.</string>
+    <string name="about_quote">"I have set my cause on nothing."</string>
+    <string name="about_quote_attribution">Max Stirner, The Ego and Its Own (1844)</string>
+    <string name="about_built_with">Built with</string>
+    <string name="about_source_note">Free software, AGPL v3. The complete license text is bundled in the app.</string>
+
+    <!-- Roadmap -->
+    <string name="roadmap_title">Roadmap</string>
+    <string name="roadmap_tripcode">Tripcode identities with profile pictures tied to them</string>
+    <string name="roadmap_music">Music player UI with synced LRC lyrics on audio posts</string>
+    <string name="roadmap_reactions">Reaction picker for threads and posts</string>
+    <string name="roadmap_notifications">Reply notifications and unread pings (server: PLANNED)</string>
+    <string name="roadmap_tokens">API token auth instead of captcha-per-post (server: PLANNED)</string>
+    <string name="roadmap_note">Also waiting on the server: GET /api/v1/notifications and POST /api/v1/auth/token are marked PLANNED in the API. The BGM payload (title, artist, cover, synced lyrics) already ships in thread responses.</string>
+
+    <!-- Launcher shortcuts -->
+    <string name="shortcut_settings_short">Settings</string>
+    <string name="shortcut_settings_long">Open settings</string>
+    <string name="shortcut_board_long">Open %1$s</string>
+
+    <!-- Home-screen widget -->
+    <string name="widget_name">Latest threads</string>
+    <string name="widget_description">Latest threads from your pinned board</string>
+    <string name="widget_loading">Loading…</string>
+    <string name="widget_not_configured">No board pinned yet.</string>
+    <string name="widget_open_settings">Open settings to pick one</string>
+    <string name="widget_no_threads">No threads yet</string>
+    <string name="widget_retry">Try again</string>
+    <string name="widget_refresh">Refresh</string>
+</resources>

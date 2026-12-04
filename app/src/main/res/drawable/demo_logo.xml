@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Demo artwork for the offline dataset: the 6chan clover. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="600dp"
+    android:height="400dp"
+    android:viewportWidth="600"
+    android:viewportHeight="400">
+
+    <!-- backdrop -->
+    <path
+        android:fillColor="#0D2B29"
+        android:pathData="M0,0h600v400h-600z" />
+
+    <!-- four leaves, darker to lighter so overlaps read as petals -->
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M215,130a85,85 0 1 0 170,0a85,85 0 1 0 -170,0z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M145,200a85,85 0 1 0 170,0a85,85 0 1 0 -170,0z" />
+    <path
+        android:fillColor="#4DB6AC"
+        android:pathData="M285,200a85,85 0 1 0 170,0a85,85 0 1 0 -170,0z" />
+    <path
+        android:fillColor="#80CBC4"
+        android:pathData="M215,270a85,85 0 1 0 170,0a85,85 0 1 0 -170,0z" />
+
+    <!-- amber spark in the middle -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M282,182a18,18 0 1 0 36,0a18,18 0 1 0 -36,0z" />
+</vector>

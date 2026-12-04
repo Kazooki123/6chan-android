@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only the DataStore (base URL, favorites, widget board) is worth keeping. -->
+    <include domain="file" path="datastore/" />
+</full-backup-content>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Static shortcut: quick access to settings. Favorite boards are added
+         as dynamic shortcuts at runtime by ShortcutsController. -->
+    <shortcut
+        android:shortcutId="settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settings"
+        android:shortcutShortLabel="@string/shortcut_settings_short"
+        android:shortcutLongLabel="@string/shortcut_settings_long">
+        <intent
+            android:action="com.sixchan.client.action.OPEN_SETTINGS"
+            android:targetPackage="com.sixchan.client"
+            android:targetClass="com.sixchan.client.MainActivity" />
+    </shortcut>
+</shortcuts>
