@@ -163,10 +163,12 @@ is `adb` (Android Debug Bridge). Full guide:
 
 ### 1. Install ADB on Windows 11
 
-Either via winget (PowerShell):
+Either via winget or scoop (PowerShell):
 
 ```powershell
 winget install Google.PlatformTools
+
+scoop install android-ctl
 ```
 
 or download the zip from
@@ -174,12 +176,12 @@ or download the zip from
 (e.g. to `C:\platform-tools`) and run `adb` from there. Open a **new**
 terminal afterwards so `adb` is on PATH (`adb --version` to verify).
 
-### 2. Prepare the phone (Oppo / ColorOS)
+### 2. Prepare your phone
 
 1. Settings -> About device -> tap **Version** 7 times (Developer options
    unlock) - already done if USB debugging is on.
 2. Settings -> System -> Developer options: keep **USB debugging** on.
-3. Also enable **Install via USB** - ColorOS needs it for `adb install`
+3. Also enable **Install via USB** - ColorOS (or any Android phone) needs it for `adb install`
    (it may ask you to sign in with an Oppo account; that is normal).
 4. If installs still fail with `INSTALL_FAILED_USER_RESTRICTED`, turn off
    **Permission monitoring** in Developer options and retry.
@@ -227,12 +229,11 @@ Hit **Save and test**; it should answer "Connection OK - N boards".
 ### 5. Install the APK
 
 ```powershell
-adb install -r SixChan-v0.4.0-debug.apk
+adb -d -r install 6chanDebug.apk
 ```
 
 `-r` reinstalls/updates over an older build without wiping app data. If you
- get a signature mismatch, uninstall first (`adb uninstall com.sixchan.client`)
- - that does wipe data (including your saved base URL).
+ get a signature mismatch, uninstall first (`adb uninstall com.sixchan.client`) - that does wipe data (including your saved base URL).
 
 ### Alternatives
 
